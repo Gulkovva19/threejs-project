@@ -1,0 +1,35 @@
+{
+  "name": "threejs-project",
+  "version": "1.0.0",
+  "description": "Интерактивная 3D сцена с использованием Three.js",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 8080 -o",
+    "dev": "npx live-server --port=8080 --open=/index.html",
+    "build": "echo 'Проект готов к использованию'"
+  },
+  "keywords": [
+    "threejs",
+    "3d",
+    "webgl",
+    "javascript",
+    "interactive"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2"
+  },
+  "dependencies": {
+    "three": "^0.158.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/threejs-project.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/threejs-project/issues"
+  },
+  "homepage": "https://github.com/yourusername/threejs-project#readme"
+}
